@@ -77,7 +77,6 @@ When Uvicorn workers choke at 5000 req/s, uptime checks and RSS graphs are usele
 <h2>🚀 Scaling in Kubernetes</h2>
 <p>For cloud-native deployments, use the <strong>Sidecar Pattern</strong>. Your app ships logs to <code>stdout</code> and traces to a local <code>otel-collector</code> sidecar. This architecture decouples your app from the backend, allowing you to swap storage (Loki/Elasticsearch) without changing a single line of Python code.</p>
 
-<p>If building this pipeline feels like a bottleneck, our <strong>Lazy Publish</strong> workflow can generate documented, SEO-optimized technical guides and configs for your internal infrastructure in seconds.</p>
 
 <div style="text-align: center;">
      Read Full Engineering Note https://krun.pro/python-observability/
